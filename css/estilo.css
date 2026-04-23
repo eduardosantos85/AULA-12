@@ -1,6 +1,5 @@
 
 body{
-text-align: center;
 font-family: sans-serif;
 
 
@@ -20,7 +19,7 @@ border-collapse: collapse;
 th{
 border: 2px solid black;
 background-color: rgb(190, 190, 155);
-
+padding: 16px;
 
 }
 
@@ -28,5 +27,6 @@ td{
 
 border: 2px solid black;
 text-align: center;
+padding: 10px;
 
 }
